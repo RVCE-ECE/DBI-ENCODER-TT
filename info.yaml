@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "Approximate Majority Voter DBI Encoder"      # Project title
-  author:       ""      # Your name
+  author:       "Raghavendra"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "9-bit DBI encoder with a selectable accurate or approximate majority voter"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
