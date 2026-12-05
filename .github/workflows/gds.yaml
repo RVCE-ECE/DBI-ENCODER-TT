@@ -16,7 +16,7 @@ jobs:
       - name: Build GDS
         uses: TinyTapeout/tt-gds-action@ttihp27a
         with:
-          pdk: ihp-sg13cmos5l # or ihp-sg13g2
+          pdk: gf180mcuD
 
   precheck:
     needs: gds
